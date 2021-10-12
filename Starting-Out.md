@@ -26,8 +26,10 @@ The `fernet_key`, which is used to encrypt connection passwords in the database,
 
 #### `.env`
 ```
-$AIRFLOW__CORE__FERNET_KEY="some key"
-$AIRFLOW__WEBSERVER__SECRET_KEY="some other key"
+AIRFLOW__CORE__FERNET_KEY="some key"
+FERNET_KEY="some key"
+AIRFLOW__WEBSERVER__SECRET_KEY="some other key"
+SECRET_KEY="some other key"
 ```
 
 The `airflow.cfg` file can point to these variables like so:
